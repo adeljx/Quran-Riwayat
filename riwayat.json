@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "count": 5,
-  "generated_at": "2026-12-25",
-  "base_url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v1/",
+  "generated_at": "2026-12-26",
+  "base_url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v2/",
   "note_ar": "بيانات روايات القرآن بصيغة نصية (text.json و lines.json وخط المصحف) لكل رواية. رواية حفص غير مذكورة هنا لأنها مدمجة داخل التطبيق ولا تحتاج تحميل.",
   "riwayat": [
     {
@@ -11,9 +11,9 @@
       "edition": "KFGQPC Uthmanic Warsh v2-1",
       "ayat_count": 6214,
       "page_count": 604,
-      "size_bytes": 533744,
-      "sha256": "3d1a83bbc4b97b34c45a2b61201323005caf9378052a77c0165895393022448e",
-      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v1/quran-warsh.zip"
+      "size_bytes": 549113,
+      "sha256": "3e1fb61630d537d3578a976bdbb7d564ef5a95c604b8e9ef54e15faea8bc7269",
+      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v2/quran-warsh.zip"
     },
     {
       "key": "qaloun",
@@ -21,9 +21,9 @@
       "edition": "KFGQPC Uthmanic Qaloun v2-1",
       "ayat_count": 6214,
       "page_count": 604,
-      "size_bytes": 529382,
-      "sha256": "7d39142916cab4e962f2d3ea2498c75c665c5421d8c0b805c1c4c62c7df18bd2",
-      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v1/quran-qaloun.zip"
+      "size_bytes": 544753,
+      "sha256": "3e8d248e9e4df8ac1a3b086229a89a5ce50675ad18f1257d163c1669bf901757",
+      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v2/quran-qaloun.zip"
     },
     {
       "key": "shuba",
@@ -31,9 +31,9 @@
       "edition": "KFGQPC Uthmanic Shuba v2-0",
       "ayat_count": 6236,
       "page_count": 604,
-      "size_bytes": 517313,
-      "sha256": "60ffc04f32b383c40c89904db2a62b72b3b368e94ec1d8d59cfb6f2924dfde76",
-      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v1/quran-shuba.zip"
+      "size_bytes": 532497,
+      "sha256": "6378228de57c8990ff255896ece73617ead2a8a726b2a21580d141a30e237330",
+      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v2/quran-shuba.zip"
     },
     {
       "key": "douri",
@@ -41,9 +41,9 @@
       "edition": "KFGQPC Uthmanic Douri v2-0",
       "ayat_count": 6217,
       "page_count": 604,
-      "size_bytes": 536894,
-      "sha256": "81c375e44fd8ddad4bee583bac84f0a5e82eb165e5b6b276f3e8aaf8f14802f5",
-      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v1/quran-douri.zip"
+      "size_bytes": 552252,
+      "sha256": "e14a20df7f0d1e47b817b742008910831530c108b47a9e52ee3cf55251b21e7b",
+      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v2/quran-douri.zip"
     },
     {
       "key": "sousi",
@@ -51,9 +51,9 @@
       "edition": "KFGQPC Uthmanic Sousi v2-0",
       "ayat_count": 6217,
       "page_count": 604,
-      "size_bytes": 535994,
-      "sha256": "6986aa183b0cf3d3a49b3edf4b3be2ebac73b977550bbe7627dd201eb13f350d",
-      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v1/quran-sousi.zip"
+      "size_bytes": 551335,
+      "sha256": "a6372f992569460cae3b883afafa02a431c63ccb267f3a6496cf8205380240b1",
+      "url": "https://github.com/adeljx/Quran-Riwayat/releases/download/v2/quran-sousi.zip"
     }
   ]
 }
