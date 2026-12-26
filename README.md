@@ -1,4 +1,7 @@
-# Quran-Riwayat — بيانات روايات القرآن
+# Quran-Riwayat: بيانات روايات القرآن
+
+## تحديث v3
+أصبحت خريطة `number_in_hafs.json` نصية، فهي تقابل نص الآية بنصها. في الروايات التي تُطبع فيها بسملة الفاتحة بلا رقم، لا تُحسب البسملة آية رقم 1 ولا تُربط بالآية الأولى. الإصداران v1 وv2 ما زالا متاحين كما هما: [v1](https://github.com/adeljx/Quran-Riwayat/releases/tag/v1) و[v2](https://github.com/adeljx/Quran-Riwayat/releases/tag/v2).
 
 ## تحديث v2
 أضيف إلى حزم v2 الملف `number_in_hafs.json` لربط ترقيم آيات الرواية بترقيم حفص. إصدار v1 ما زال متاحًا كما هو.
@@ -17,6 +20,7 @@
 | `text.json` | نص القرآن كاملًا مقسَّمًا على الآيات بأرقام صفحات المصحف |
 | `lines.json` | توزيع الآيات على أسطر صفحات المصحف (604 صفحات، 15 سطرًا للصفحة) |
 | `manifest.json` | بيانات الرواية: الاسم، الطبعة، عدد الآيات، عدد الصفحات، وبصمات SHA-256 للملفات |
+| `number_in_hafs.json` | خريطة ترقيم آيات الرواية مقابل آيات حفص |
 | `README-ar.md` | وصف مختصر للحزمة |
 | ملف الخط `.ttf` | خط المصحف الخاص بالرواية |
 
@@ -26,13 +30,15 @@
 
 ## الإصدار
 
-الحزم منشورة في صفحة الإصدارات تحت الوسم `v1`:
+حزم v3 منشورة في صفحة الإصدارات تحت الوسم `v3`:
 
 ```
-https://github.com/adeljx/Quran-Riwayat/releases/download/v1/quran-<riwaya>.zip
+https://github.com/adeljx/Quran-Riwayat/releases/download/v3/quran-<riwaya>.zip
 ```
 
 حيث `<riwaya>` واحدة من: `warsh`، `qaloun`، `shuba`، `douri`، `sousi`.
+
+الإصداران السابقان v1 وv2 ما زالا متاحين كما هما، عبر [v1](https://github.com/adeljx/Quran-Riwayat/releases/tag/v1) و[v2](https://github.com/adeljx/Quran-Riwayat/releases/tag/v2).
 
 ## المصدر
 
